@@ -1,0 +1,111 @@
+{
+  "playlists": {
+    "Rock Classics": [
+      {
+        "song_id": "1",
+        "title": "Bohemian Rhapsody",
+        "artist": "Queen",
+        "duration": 355,
+        "rating": 5,
+        "added_time": "2025-08-04T15:29:17.664783"
+      },
+      {
+        "song_id": "2",
+        "title": "Stairway to Heaven",
+        "artist": "Led Zeppelin",
+        "duration": 482,
+        "rating": 5,
+        "added_time": "2025-08-04T15:29:17.664783"
+      },
+      {
+        "song_id": "3",
+        "title": "Hotel California",
+        "artist": "Eagles",
+        "duration": 391,
+        "rating": 0,
+        "added_time": "2025-08-04T15:29:17.664783"
+      },
+      {
+        "song_id": "4",
+        "title": "Sweet Child O' Mine",
+        "artist": "Guns N' Roses",
+        "duration": 356,
+        "rating": 0,
+        "added_time": "2025-08-04T15:29:17.664783"
+      }
+    ],
+    "Pop Hits": [
+      {
+        "song_id": "5",
+        "title": "Shape of You",
+        "artist": "Ed Sheeran",
+        "duration": 263,
+        "rating": 4,
+        "added_time": "2025-08-04T15:29:17.664783"
+      },
+      {
+        "song_id": "6",
+        "title": "Blinding Lights",
+        "artist": "The Weeknd",
+        "duration": 200,
+        "rating": 4,
+        "added_time": "2025-08-04T15:29:17.664783"
+      },
+      {
+        "song_id": "7",
+        "title": "Watermelon Sugar",
+        "artist": "Harry Styles",
+        "duration": 174,
+        "rating": 0,
+        "added_time": "2025-08-04T15:29:17.664783"
+      },
+      {
+        "song_id": "8",
+        "title": "Levitating",
+        "artist": "Dua Lipa",
+        "duration": 203,
+        "rating": 0,
+        "added_time": "2025-08-04T15:29:17.664783"
+      }
+    ],
+    "Chill Vibes": [
+      {
+        "song_id": "9",
+        "title": "Weightless",
+        "artist": "Marconi Union",
+        "duration": 480,
+        "rating": 5,
+        "added_time": "2025-08-04T15:29:17.664783"
+      },
+      {
+        "song_id": "10",
+        "title": "Clair de Lune",
+        "artist": "Claude Debussy",
+        "duration": 300,
+        "rating": 0,
+        "added_time": "2025-08-04T15:29:17.664783"
+      },
+      {
+        "song_id": "11",
+        "title": "River",
+        "artist": "Joni Mitchell",
+        "duration": 240,
+        "rating": 0,
+        "added_time": "2025-08-04T15:29:17.664783"
+      },
+      {
+        "song_id": "12",
+        "title": "Mad World",
+        "artist": "Gary Jules",
+        "duration": 189,
+        "rating": 0,
+        "added_time": "2025-08-04T15:29:17.664783"
+      }
+    ]
+  },
+  "blocked_artists": [
+    "nickelback"
+  ],
+  "current_playlist": "Rock Classics",
+  "song_counter": 13
+}
